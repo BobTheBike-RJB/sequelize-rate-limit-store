@@ -1,0 +1,26 @@
+{
+  "name": "sequelize-rate-limit-store",
+  "version": "1.0.0",
+  "description": "A Sequelize store for express-rate-limit.",
+  "keywords": [
+    "express-rate-limit"
+  ],
+  "license": "MIT",
+  "author": "BobTheBike",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "test": ""
+  },
+  "dependencies": {
+    "sequelize": "^6.37.7"
+  },
+  "peerDependencies": {
+    "express-rate-limit": ">= 6",
+    "sequelize": ">= 6"
+  },
+  "engines": {
+    "node": ">=18.0.0 <26.0.0",
+    "npm": ">=8.0.0"
+  }
+}
